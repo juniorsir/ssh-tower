@@ -1,0 +1,3 @@
+[console_scripts]
+tower = tower.cli:main
+tower-daemon = tower.daemon:start_daemon_mode

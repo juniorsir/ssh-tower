@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: ssh-tower
+Version: 2.5.0
+Summary: An advanced SSH connection manager with AirDrop-style UDP pairing and network scanning.
+Author-email: JuniorSir <juniorsir.bot@gmail.com>
+Classifier: Programming Language :: Python :: 3
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Operating System :: OS Independent
+Requires-Python: >=3.7
+Description-Content-Type: text/markdown
+Requires-Dist: paramiko>=3.0.0
+Requires-Dist: cryptography>=43.0.0
+Requires-Dist: requests

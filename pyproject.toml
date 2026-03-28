@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ssh-tower"
+version = "2.5.0"
+authors = [
+  { name="JuniorSir", email="juniorsir.bot@gmail.com" },
+]
+description = "An advanced SSH connection manager with AirDrop-style UDP pairing and network scanning."
+readme = "README.md"
+requires-python = ">=3.7"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "paramiko>=3.0.0",
+    "cryptography>=43.0.0",
+    "requests"
+]
+
+[project.scripts]
+# This lets users type 'ssh-nexus' in their terminal to launch the app!
+tower = "tower.cli:main"
+tower-daemon = "tower.daemon:start_daemon_mode"
